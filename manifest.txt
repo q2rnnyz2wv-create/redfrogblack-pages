@@ -1,5 +1,6 @@
 site/.nojekyll
 site/404.html
+site/CNAME
 site/assets/base.css
 site/assets/favicon.svg
 site/assets/script.js
