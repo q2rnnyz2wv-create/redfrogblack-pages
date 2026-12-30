@@ -38,5 +38,6 @@ site/rise-or-else/_style.css
 site/rise-or-else/delete.html
 site/rise-or-else/index.html
 site/rise-or-else/privacy.html
+site/rise-or-else/support.html
 site/rise-or-else/terms.html
 site/terms.html
